@@ -1,0 +1,31 @@
+# Hozaifa Abozaid (حذيفة أبو زيد) — hzifa33.com
+
+> Official portfolio of Hozaifa Abozaid: Customer Experience Advisor at Expedia, Full-Stack Web Developer (React, TypeScript, Node.js), former eDreams Prime Client Retention Specialist, and IT & Automation Specialist based in Cairo, Egypt. Trilingual in Arabic, Spanish (B2), and English (B1).
+
+## Canonical Pages
+- [English Portfolio (Primary)](https://hzifa33.com/): Full overview, experience, skills, interactive CV, and HozAI assistant.
+- [Arabic Portfolio (العربية)](https://hzifa33.com/ar/): Full native Arabic RTL experience.
+- [Spanish Portfolio (Español)](https://hzifa33.com/es/): Full Spanish experience.
+- [Curriculum Vitae (PDF)](https://hzifa33.com/assets/cv.pdf): Downloadable executive resume.
+
+## Machine-Readable & AI-Agent Endpoints
+- [Complete Single-Pass Dossier (llms-full.txt)](https://hzifa33.com/llms-full.txt): Full structured career history, skills, education, languages, and Q&A in EN/AR/ES for one-fetch RAG ingestion.
+- [Structured JSON Profile (profile.json)](https://hzifa33.com/profile.json): Clean JSON representation of identity, roles, skills, education, languages, and verified links.
+- [Agent Discovery Card (.well-known/agent.json)](https://hzifa33.com/.well-known/agent.json): Machine-readable agent capability and interactive HozAI recruiter copilot descriptor.
+
+## Key Verified Facts
+- **Canonical Domain:** https://hzifa33.com
+- **Current Role:** Customer Experience Advisor at Expedia (November 2026 – Present)
+- **Previous Highlight:** Customer Service Representative — Client Retention at eDreams Prime (November 2025 – July 2026)
+- **Engineering Stack:** React, TypeScript, JavaScript, Node.js, Express, RESTful APIs, SQL, MongoDB, CLI & Workflow Automation, RTL/LTR UI
+- **Academic Honours:** BA in Languages and Translation — Spanish Language and Literature (Second in Class, Upper Second Class Honours 2:1)
+- **Languages:** Arabic (Native), Spanish (Upper Intermediate B2), English (Intermediate B1)
+- **Location:** Cairo, Egypt (Open to Remote, Hybrid, and Freelance opportunities)
+
+## Direct Verified Contact
+- Email: mailto:wahdany2003@gmail.com
+- WhatsApp: [@hzifa](https://wa.me/hzifa)
+- GitHub: https://github.com/Hzifa33
+- LinkedIn: https://linkedin.com/in/Hzifa33
+- X (Twitter): https://x.com/Hzifa33
+- Telegram: https://t.me/Hzifa33

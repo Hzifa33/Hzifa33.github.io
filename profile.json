@@ -1,0 +1,119 @@
+{
+  "$schema": "https://schema.org/Person",
+  "version": "2026.12",
+  "updatedAt": "2026-12-20",
+  "canonicalUrl": "https://hzifa33.com/",
+  "alternateUrls": {
+    "en": "https://hzifa33.com/",
+    "ar": "https://hzifa33.com/ar/",
+    "es": "https://hzifa33.com/es/"
+  },
+  "identity": {
+    "name": "Hozaifa Abozaid",
+    "arabicName": "حذيفة أبو زيد",
+    "handles": ["Hzifa33", "@hzifa"],
+    "headline": "Customer Experience Advisor at Expedia · Full-Stack Developer · IT & Automation",
+    "location": {
+      "city": "Cairo",
+      "country": "Egypt",
+      "countryCode": "EG",
+      "timezone": "Africa/Cairo"
+    },
+    "avatar": "https://hzifa33.com/assets/me.jpg",
+    "cvPdf": "https://hzifa33.com/assets/cv.pdf",
+    "availability": ["Remote", "Hybrid", "Full-Time", "Freelance"]
+  },
+  "metrics": {
+    "yearsExperience": 5,
+    "projectsCompleted": 50,
+    "clientsServed": 100,
+    "languagesCount": 3
+  },
+  "experience": [
+    {
+      "id": "expedia",
+      "current": true,
+      "company": "Expedia",
+      "department": "Customer Support",
+      "role": "Customer Experience Advisor",
+      "startDate": "2026-11",
+      "endDate": null,
+      "highlights": [
+        "Delivering end-to-end multilingual customer support for global travelers across bookings, modifications, and complex itinerary resolutions.",
+        "Resolving high-priority escalations with empathy, accuracy, and speed to uphold top customer satisfaction (CSAT).",
+        "Advising customers on travel policies, flexible options, and tailored solutions in Arabic, Spanish (B2), and English."
+      ]
+    },
+    {
+      "id": "edreams",
+      "current": false,
+      "company": "eDreams",
+      "department": "Prime Subscription",
+      "role": "Customer Service Representative - Client Retention",
+      "startDate": "2025-11",
+      "endDate": "2026-07",
+      "highlights": [
+        "Managing customer accounts and Prime Subscriptions.",
+        "Direct customer interaction to resolve issues, strengthen relationships, and boost company loyalty rates.",
+        "Leveraging negotiation and persuasion skills to reduce subscription cancellation rates."
+      ]
+    },
+    {
+      "id": "backend",
+      "current": false,
+      "company": "Web Development",
+      "role": "Back-End Web Developer",
+      "startDate": "2024",
+      "endDate": "2026",
+      "highlights": [
+        "Building robust and scalable server-side architectures using Node.js and Express.",
+        "Designing and implementing RESTful APIs, database schemas (SQL, MongoDB), and secure authentication flows."
+      ]
+    },
+    {
+      "id": "frontend",
+      "current": false,
+      "company": "Web Development",
+      "role": "Front-End Web Developer",
+      "startDate": "2021",
+      "endDate": "2025",
+      "highlights": [
+        "Designing and developing interactive, visually appealing user interfaces for websites.",
+        "Writing clean, maintainable code to ensure smooth user experience and responsive RTL/LTR design."
+      ]
+    }
+  ],
+  "skills": {
+    "technical": ["React", "TypeScript", "JavaScript", "Node.js", "Express", "RESTful APIs", "SQL", "MongoDB", "CLI & Automation", "RTL/LTR UI"],
+    "customerExperience": ["Customer Advisory", "CSAT Excellence", "Negotiation", "Churn Reduction", "Conflict Resolution", "High-Pressure Execution"]
+  },
+  "education": {
+    "degree": "BA in Languages and Translation – Spanish Language and Literature",
+    "faculty": "Faculty of Languages & Translation",
+    "honours": "Upper Second Class Honours (2:1)",
+    "rank": "Second in Class"
+  },
+  "languages": [
+    { "code": "ar", "name": "Arabic", "level": "Native", "proficiencyPct": 100 },
+    { "code": "es", "name": "Spanish", "level": "Upper Intermediate (B2)", "proficiencyPct": 75 },
+    { "code": "en", "name": "English", "level": "Intermediate (B1)", "proficiencyPct": 55 }
+  ],
+  "contact": {
+    "email": "wahdany2003@gmail.com",
+    "whatsappHandle": "@hzifa",
+    "whatsappUrl": "https://wa.me/hzifa",
+    "profiles": {
+      "github": "https://github.com/Hzifa33",
+      "linkedin": "https://linkedin.com/in/Hzifa33",
+      "x": "https://x.com/Hzifa33",
+      "telegram": "https://t.me/Hzifa33",
+      "instagram": "https://instagram.com/Hzifa33",
+      "facebook": "https://facebook.com/Hzifa33"
+    }
+  },
+  "aiResources": {
+    "llmsTxt": "https://hzifa33.com/llms.txt",
+    "llmsFullTxt": "https://hzifa33.com/llms-full.txt",
+    "agentCard": "https://hzifa33.com/.well-known/agent.json"
+  }
+}

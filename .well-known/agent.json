@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0",
+  "name": "Hozaifa Abozaid — HozAI Portfolio Agent",
+  "description": "Official AI-ready identity and recruiter copilot for Hozaifa Abozaid (Customer Experience Advisor at Expedia, Full-Stack Developer, IT & Automation Specialist).",
+  "url": "https://hzifa33.com/",
+  "provider": {
+    "name": "Hozaifa Abozaid",
+    "url": "https://hzifa33.com/"
+  },
+  "defaultInputModes": ["text/plain", "application/json"],
+  "defaultOutputModes": ["text/markdown", "application/json"],
+  "languages": ["en", "ar", "es"],
+  "documentation": {
+    "llmsTxt": "https://hzifa33.com/llms.txt",
+    "llmsFullTxt": "https://hzifa33.com/llms-full.txt",
+    "structuredProfile": "https://hzifa33.com/profile.json",
+    "resumePdf": "https://hzifa33.com/assets/cv.pdf",
+    "sitemap": "https://hzifa33.com/sitemap.xml"
+  },
+  "capabilities": [
+    {
+      "id": "candidate_qa",
+      "name": "Candidate Q&A",
+      "description": "Answer factual questions about Hozaifa Abozaid's experience at Expedia and eDreams, Full-Stack skills, languages, and availability."
+    },
+    {
+      "id": "job_fit_analysis",
+      "name": "Job Description Compatibility Scorer",
+      "description": "Evaluate job descriptions against Hozaifa's skills, experience, and trilingual profile."
+    },
+    {
+      "id": "recruiter_brief",
+      "name": "Executive Hiring Brief",
+      "description": "Retrieve concise ATS-ready candidate snapshots in English, Arabic, and Spanish."
+    }
+  ],
+  "contact": {
+    "email": "wahdany2003@gmail.com",
+    "whatsapp": "https://wa.me/hzifa"
+  }
+}

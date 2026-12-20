@@ -1,4 +1,55 @@
+# hzifa33.com — Hozaifa Abozaid Official Portfolio
+# Search Engine & Generative AI Crawler Policy (SEO + GEO + AEO)
+
 User-agent: *
 Allow: /
+Disallow: /portfolio-src/
 
+# Explicitly Welcome Major Search & AI Citation Engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+# Discovery Maps
 Sitemap: https://hzifa33.com/sitemap.xml
+# AI Agent Index: https://hzifa33.com/llms.txt
+# Full AI Dossier: https://hzifa33.com/llms-full.txt
+# Structured JSON: https://hzifa33.com/profile.json

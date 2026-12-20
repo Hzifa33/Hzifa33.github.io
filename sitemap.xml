@@ -1,33 +1,65 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hzifa33.com/</loc></url>
-  <url><loc>https://hzifa33.com/ar/</loc></url>
-  <url><loc>https://hzifa33.com/es/</loc></url>
-  <url><loc>https://hzifa33.com/tools/calculators/</loc></url>
-  <url><loc>https://hzifa33.com/ar/tools/calculators/</loc></url>
-  <url><loc>https://hzifa33.com/es/tools/calculators/</loc></url>
-  <url><loc>https://hzifa33.com/tools/image/</loc></url>
-  <url><loc>https://hzifa33.com/ar/tools/image/</loc></url>
-  <url><loc>https://hzifa33.com/es/tools/image/</loc></url>
-  <url><loc>https://hzifa33.com/tools/</loc></url>
-  <url><loc>https://hzifa33.com/ar/tools/</loc></url>
-  <url><loc>https://hzifa33.com/es/tools/</loc></url>
-  <url><loc>https://hzifa33.com/tools/password/</loc></url>
-  <url><loc>https://hzifa33.com/ar/tools/password/</loc></url>
-  <url><loc>https://hzifa33.com/es/tools/password/</loc></url>
-  <url><loc>https://hzifa33.com/tools/pdf/</loc></url>
-  <url><loc>https://hzifa33.com/ar/tools/pdf/</loc></url>
-  <url><loc>https://hzifa33.com/es/tools/pdf/</loc></url>
-  <url><loc>https://hzifa33.com/tools/qr/</loc></url>
-  <url><loc>https://hzifa33.com/ar/tools/qr/</loc></url>
-  <url><loc>https://hzifa33.com/es/tools/qr/</loc></url>
-  <url><loc>https://hzifa33.com/tools/split-bill/</loc></url>
-  <url><loc>https://hzifa33.com/ar/tools/split-bill/</loc></url>
-  <url><loc>https://hzifa33.com/es/tools/split-bill/</loc></url>
-  <url><loc>https://hzifa33.com/tools/text/</loc></url>
-  <url><loc>https://hzifa33.com/ar/tools/text/</loc></url>
-  <url><loc>https://hzifa33.com/es/tools/text/</loc></url>
-  <url><loc>https://hzifa33.com/tools/whatsapp/</loc></url>
-  <url><loc>https://hzifa33.com/ar/tools/whatsapp/</loc></url>
-  <url><loc>https://hzifa33.com/es/tools/whatsapp/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://hzifa33.com/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hzifa33.com/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hzifa33.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://hzifa33.com/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hzifa33.com/" />
+    <image:image>
+      <image:loc>https://hzifa33.com/assets/me.jpg</image:loc>
+      <image:title>Hozaifa Abozaid — Customer Experience Advisor and Full-Stack Developer</image:title>
+      <image:caption>Portrait of Hozaifa Abozaid, Customer Experience Advisor at Expedia and Full-Stack Developer based in Cairo, Egypt.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://hzifa33.com/assets/social-preview.png</image:loc>
+      <image:title>Hozaifa Abozaid Official Portfolio — hzifa33.com</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://hzifa33.com/ar/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hzifa33.com/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hzifa33.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://hzifa33.com/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hzifa33.com/" />
+    <image:image>
+      <image:loc>https://hzifa33.com/assets/me.jpg</image:loc>
+      <image:title>حذيفة أبو زيد — مستشار خدمة العملاء ومطور ويب متكامل</image:title>
+      <image:caption>صورة حذيفة أبو زيد، مستشار خدمة وتجربة العملاء في Expedia ومطور ويب متكامل في القاهرة.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://hzifa33.com/es/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hzifa33.com/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hzifa33.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://hzifa33.com/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hzifa33.com/" />
+    <image:image>
+      <image:loc>https://hzifa33.com/assets/me.jpg</image:loc>
+      <image:title>Hozaifa Abozaid — Asesor de Experiencia al Cliente y Desarrollador Full-Stack</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://hzifa33.com/assets/cv.pdf</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://hzifa33.com/llms.txt</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.70</priority>
+  </url>
 </urlset>
