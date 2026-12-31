@@ -1,0 +1,17 @@
+{
+  "name": "HozArcade — ألعاب إبداعية أوفلاين",
+  "short_name": "HozArcade",
+  "description": "10 ألعاب فيزيائية وإبداعية حديثة تعمل بالكامل بدون إنترنت",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0B0F1A",
+  "theme_color": "#0B0F1A",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
