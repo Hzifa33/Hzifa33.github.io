@@ -1,4 +1,4 @@
-const CACHE = 'hoz-arcade-offline-v3';
+const CACHE = 'hoz-arcade-offline-v5';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
