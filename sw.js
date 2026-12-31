@@ -1,14 +1,14 @@
 /* Hozaifa Abozaid Portfolio — Offline-Ready Network-First Service Worker */
-const CACHE = 'hoz-portfolio-seo-2026-v15';
+const CACHE = 'hoz-portfolio-seo-2026-v16';
 const PRECACHE = [
   '/',
   '/ar/',
   '/es/',
   '/manifest.webmanifest',
-  '/assets/app/portfolio-app.css?v=nb15',
-  '/assets/app/portfolio-app.js?v=nb15',
-  '/assets/logo-light.svg?v=nb15',
-  '/assets/logo-dark.svg?v=nb15',
+  '/assets/app/portfolio-app.css?v=nb16',
+  '/assets/app/portfolio-app.js?v=nb16',
+  '/assets/logo-light.svg?v=nb16',
+  '/assets/logo-dark.svg?v=nb16',
   '/assets/me.jpg',
   '/llms.txt',
   '/profile.json',

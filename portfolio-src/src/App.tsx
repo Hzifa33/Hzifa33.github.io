@@ -201,6 +201,15 @@ export const App: React.FC = () => {
     }
   }, []);
 
+  const handleLangClick = useCallback(
+    (e: React.MouseEvent<HTMLAnchorElement>, nextLang: Lang) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+      e.preventDefault();
+      switchLang(nextLang);
+    },
+    [switchLang]
+  );
+
   useEffect(() => {
     document.documentElement.classList.toggle('dark', dark);
     try {
@@ -209,7 +218,7 @@ export const App: React.FC = () => {
       // ignore
     }
     const fav = document.querySelector<HTMLLinkElement>('link[rel="icon"]');
-    if (fav) fav.href = dark ? '/assets/logo-dark.svg?v=nb14' : '/assets/logo-light.svg?v=nb14';
+    if (fav) fav.href = dark ? '/assets/logo-dark.svg?v=nb16' : '/assets/logo-light.svg?v=nb16';
     const metaTheme = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
     if (metaTheme) metaTheme.content = dark ? '#161616' : '#FAF4E6';
   }, [dark]);
@@ -508,18 +517,20 @@ export const App: React.FC = () => {
                       transition={{ duration: 0.12 }}
                     >
                       {(['en', 'ar', 'es'] as Lang[]).map((code) => (
-                        <button
+                        <a
                           key={code}
-                          type="button"
+                          href={localizePath('/', code)}
+                          hrefLang={code}
                           role="menuitem"
+                          aria-current={lang === code ? 'page' : undefined}
                           className={`nb-lang-opt ${lang === code ? 'is-active' : ''}`}
-                          onClick={() => switchLang(code)}
+                          onClick={(e) => handleLangClick(e, code)}
                         >
                           <span>
                             {code === 'en' ? 'English' : code === 'ar' ? 'العربية' : 'Español'}
                           </span>
                           <span className="mono" dir="ltr">{code.toUpperCase()}</span>
-                        </button>
+                        </a>
                       ))}
                     </motion.div>
                   )}
@@ -594,14 +605,16 @@ export const App: React.FC = () => {
                   </div>
                   <div className="nb-mobile-drawer__langs" role="group" aria-label="Language">
                     {(['en', 'ar', 'es'] as Lang[]).map((code) => (
-                      <button
+                      <a
                         key={code}
-                        type="button"
+                        href={localizePath('/', code)}
+                        hrefLang={code}
+                        aria-current={lang === code ? 'page' : undefined}
                         className={`nb-drawer-lang ${lang === code ? 'is-active' : ''}`}
-                        onClick={() => switchLang(code)}
+                        onClick={(e) => handleLangClick(e, code)}
                       >
                         {code === 'en' ? 'English' : code === 'ar' ? 'العربية' : 'Español'}
-                      </button>
+                      </a>
                     ))}
                   </div>
                 </div>
@@ -1186,31 +1199,37 @@ export const App: React.FC = () => {
                 <p className="nb-footer-col-title">{ed.footerColLang}</p>
                 <ul className="nb-footer-lang-list">
                   <li>
-                    <button
-                      type="button"
+                    <a
+                      href="/"
+                      hrefLang="en"
+                      aria-current={lang === 'en' ? 'page' : undefined}
                       className={lang === 'en' ? 'is-active' : ''}
-                      onClick={() => switchLang('en')}
+                      onClick={(e) => handleLangClick(e, 'en')}
                     >
                       English
-                    </button>
+                    </a>
                   </li>
                   <li>
-                    <button
-                      type="button"
+                    <a
+                      href="/ar/"
+                      hrefLang="ar"
+                      aria-current={lang === 'ar' ? 'page' : undefined}
                       className={lang === 'ar' ? 'is-active' : ''}
-                      onClick={() => switchLang('ar')}
+                      onClick={(e) => handleLangClick(e, 'ar')}
                     >
                       العربية
-                    </button>
+                    </a>
                   </li>
                   <li>
-                    <button
-                      type="button"
+                    <a
+                      href="/es/"
+                      hrefLang="es"
+                      aria-current={lang === 'es' ? 'page' : undefined}
                       className={lang === 'es' ? 'is-active' : ''}
-                      onClick={() => switchLang('es')}
+                      onClick={(e) => handleLangClick(e, 'es')}
                     >
                       Español
-                    </button>
+                    </a>
                   </li>
                 </ul>
               </div>

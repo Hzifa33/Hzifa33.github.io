@@ -1,52 +1,98 @@
 # hzifa33.com — Hozaifa Abozaid Official Portfolio
 # Search Engine & Generative AI Crawler Policy (SEO + GEO + AEO)
+# Note: Per RFC 9309, explicit User-agent blocks override User-agent: *,
+# so Disallow rules are repeated in every block.
 
 User-agent: *
 Allow: /
 Disallow: /portfolio-src/
+Disallow: /README-ar.md
+Disallow: /CNAME
 
 # Explicitly Welcome Major Search & AI Citation Engines
 User-agent: Googlebot
 Allow: /
+Disallow: /portfolio-src/
+Disallow: /README-ar.md
+Disallow: /CNAME
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /portfolio-src/
+Disallow: /README-ar.md
+Disallow: /CNAME
 
 User-agent: Bingbot
 Allow: /
+Disallow: /portfolio-src/
+Disallow: /README-ar.md
+Disallow: /CNAME
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /portfolio-src/
+Disallow: /README-ar.md
+Disallow: /CNAME
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /portfolio-src/
+Disallow: /README-ar.md
+Disallow: /CNAME
 
 User-agent: GPTBot
 Allow: /
+Disallow: /portfolio-src/
+Disallow: /README-ar.md
+Disallow: /CNAME
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /portfolio-src/
+Disallow: /README-ar.md
+Disallow: /CNAME
 
 User-agent: Perplexity-User
 Allow: /
+Disallow: /portfolio-src/
+Disallow: /README-ar.md
+Disallow: /CNAME
 
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /portfolio-src/
+Disallow: /README-ar.md
+Disallow: /CNAME
 
 User-agent: Claude-User
 Allow: /
+Disallow: /portfolio-src/
+Disallow: /README-ar.md
+Disallow: /CNAME
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /portfolio-src/
+Disallow: /README-ar.md
+Disallow: /CNAME
 
 User-agent: Applebot
 Allow: /
+Disallow: /portfolio-src/
+Disallow: /README-ar.md
+Disallow: /CNAME
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /portfolio-src/
+Disallow: /README-ar.md
+Disallow: /CNAME
 
 User-agent: DuckAssistBot
 Allow: /
+Disallow: /portfolio-src/
+Disallow: /README-ar.md
+Disallow: /CNAME
 
 # Discovery Maps
 Sitemap: https://hzifa33.com/sitemap.xml
